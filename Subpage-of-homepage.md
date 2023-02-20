@@ -6,7 +6,7 @@ This is supposed to be a sub-page.  How do I add a ToC?
 
 blah blah
   
-<a name="headers"/>
+
 ## Headers
 
 
@@ -50,7 +50,5 @@ blah blah
 
 
 
-
-<a name="emphasis"/>
 ## Emphasis
 blah blah
