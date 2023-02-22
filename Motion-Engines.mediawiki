@@ -1,0 +1,38 @@
+__TOC__
+
+= Summary =
+
+This section describes the behavior of various motion engines. Motion engines are modifier to axes states they coordinate motion of the axes together synchronously or asynocroundly. Profile Motion responsible for coordinating engines and queueing motion "QCells"
+
+----
+
+= Rapid Engine [[doc:Home|(link)]] =  
+
+
+The most basic and simplest engine in the system. it generates velocity profile for the rapiding axis based parameters, target location and can be affected by rapid override.
+
+== [[doc:NGC.System.Motion Engines.Rapid Engine.WebHome|Synchronous Rapid Engine]] ==
+
+More complex rapid engine that is able to move up to N axes together synchronously. it profile the motion as a one vector that is distributed across all axes included in the rapid.
+
+----
+
+= Feed Engines =
+
+Feeds
+
+== Linear Interpolator ==
+
+Basic feed engine that support 6 Axes {X, Y, Z, A, B, C}
+
+== Threader ==
+
+Threads
+
+== Tapping Engine ==
+
+Taps
+
+----
+
+= [[doc:NGC.System.Motion Engines.Zero Return.WebHome|Zero Return]] =
