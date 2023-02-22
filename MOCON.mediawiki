@@ -1,9 +1,0 @@
-__TOC__ 
-
-= Summary =
-
-MOCON short for Motion Controller is responsible for communicating with all physical hardware. its main role is to control the motors of the axes.
-
-== Summary ==
-
-MOCON short for Motion Controller is responsible for communicating with all physical hardware. its main role is to control the motors of the axes.
